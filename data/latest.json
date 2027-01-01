@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31 18:49:22",
+  "generated_at": "2027-01-01 13:37:18",
   "schema_version": 2,
   "timezone": "Asia/Shanghai",
-  "overall_status": "VERIFIED",
+  "overall_status": "NOT_EXECUTION_GRADE",
   "execution_grade": false,
-  "verified_count": 25,
-  "failed_count": 0,
+  "verified_count": 0,
+  "failed_count": 25,
   "source_policy": "Sina + Tencent dual-source cross-check",
   "instruments": [
     {
@@ -17,8 +17,8 @@
       "amount": 14801551,
       "sina_time": "2026-12-31 15:00:01",
       "tencent_time": "2026-12-31 16:14:55",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "600519",
@@ -29,8 +29,8 @@
       "amount": 4513419388,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:59",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "560390",
@@ -41,8 +41,8 @@
       "amount": 34260349,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:59",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "516350",
@@ -53,8 +53,8 @@
       "amount": 111431944,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:58",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "516080",
@@ -65,8 +65,8 @@
       "amount": 111321877,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:49",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "563360",
@@ -77,8 +77,8 @@
       "amount": 6375172594,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:33",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "159142",
@@ -87,10 +87,10 @@
       "price": 0.853,
       "change_pct": 2.2781774580335754,
       "amount": 65310189.9,
-      "sina_time": "2026-12-31 15:35:15",
+      "sina_time": "2026-12-31 16:29:15",
       "tencent_time": "2026-12-31 16:14:18",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "511360",
@@ -101,8 +101,8 @@
       "amount": 58595603598,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:58",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "512400",
@@ -113,8 +113,8 @@
       "amount": 771990688,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:49",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "518880",
@@ -125,8 +125,8 @@
       "amount": 3958377261,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:41",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "510300",
@@ -137,8 +137,8 @@
       "amount": 20628505058,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:44",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "510500",
@@ -149,8 +149,8 @@
       "amount": 3446302680,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:44",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "588000",
@@ -161,8 +161,8 @@
       "amount": 6833489926,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:58",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "159915",
@@ -171,10 +171,10 @@
       "price": 2.243,
       "change_pct": 1.4014466546111977,
       "amount": 7994801521.361,
-      "sina_time": "2026-12-31 15:35:45",
+      "sina_time": "2026-12-31 16:29:45",
       "tencent_time": "2026-12-31 16:14:45",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "515180",
@@ -185,8 +185,8 @@
       "amount": 401065030,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:50",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "512800",
@@ -197,8 +197,8 @@
       "amount": 1331590992,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:47",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "512170",
@@ -209,8 +209,8 @@
       "amount": 361270547,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:15:00",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "512690",
@@ -221,8 +221,8 @@
       "amount": 399594466,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:50",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "513180",
@@ -233,8 +233,8 @@
       "amount": 1538833020,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:41",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "513100",
@@ -245,8 +245,8 @@
       "amount": 255568095,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:46",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "513500",
@@ -257,8 +257,8 @@
       "amount": 235975902,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:39",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "511010",
@@ -269,8 +269,8 @@
       "amount": 1232460945,
       "sina_time": "2026-12-31 15:00:00",
       "tencent_time": "2026-12-31 16:14:37",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "511880",
@@ -281,8 +281,8 @@
       "amount": 27523608034,
       "sina_time": "2026-12-31 15:34:58",
       "tencent_time": "2026-12-31 16:14:59",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "000001",
@@ -291,10 +291,10 @@
       "price": 3610.9718,
       "change_pct": 0.7646930706082483,
       "amount": 604121509221,
-      "sina_time": "2026-12-31 15:35:58",
+      "sina_time": "2026-12-31 16:19:58",
       "tencent_time": "2026-12-31 16:14:27",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     },
     {
       "code": "399006",
@@ -305,8 +305,8 @@
       "amount": 310225269087.51,
       "sina_time": "2026-12-31 15:00:03",
       "tencent_time": "2026-12-31 16:14:03",
-      "verification": "CLOSE_VERIFIED",
-      "reason": "双源均为当日15时后收盘参考，仅核价格"
+      "verification": "STALE",
+      "reason": "双源非当日或当前为周末"
     }
   ],
   "note": "仅逐标的核验双源价格，使用时须重核时间。公开文件不含盘口，不提供执行资格。"
